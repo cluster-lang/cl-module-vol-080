@@ -1,0 +1,10 @@
+// cl-zkp-poly-commit-stage-5017: Test Suite
+import "../zpc_5017.zk"
+
+fn test_run():
+    res := field_mul_step_5017(7, 11, 101)
+    if res != (77 + 5017) % 101: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-zkp-poly-commit-stage-5017!")

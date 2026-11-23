@@ -1,0 +1,10 @@
+// cl-zkp-poly-commit-stage-6842: Test Suite
+import "../zpc_6842.zk"
+
+fn test_run():
+    res := field_mul_step_6842(7, 11, 101)
+    if res != (77 + 6842) % 101: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-zkp-poly-commit-stage-6842!")

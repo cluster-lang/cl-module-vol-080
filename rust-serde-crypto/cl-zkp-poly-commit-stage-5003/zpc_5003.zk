@@ -1,0 +1,6 @@
+// cl-zkp-poly-commit-stage-5003
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn field_mul_step_5003(a: int, b: int, p: int) -> int:
+    return ((a * b) + 5003) % p

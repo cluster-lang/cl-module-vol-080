@@ -1,0 +1,10 @@
+// cl-zkp-poly-commit-stage-5868: Test Suite
+import "../zpc_5868.zk"
+
+fn test_run():
+    res := field_mul_step_5868(7, 11, 101)
+    if res != (77 + 5868) % 101: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-zkp-poly-commit-stage-5868!")
